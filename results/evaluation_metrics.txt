@@ -1,0 +1,44 @@
+Model: Logistic Regression
+              precision    recall  f1-score   support
+
+           0       0.77      0.83      0.80        29
+           1       0.83      0.78      0.81        32
+
+    accuracy                           0.80        61
+   macro avg       0.80      0.80      0.80        61
+weighted avg       0.81      0.80      0.80        61
+AUC Score: 0.8987
+--------------------------------------------------
+Model: Decision Tree
+              precision    recall  f1-score   support
+
+           0       0.69      0.76      0.72        29
+           1       0.76      0.69      0.72        32
+
+    accuracy                           0.72        61
+   macro avg       0.72      0.72      0.72        61
+weighted avg       0.72      0.72      0.72        61
+AUC Score: 0.7231
+--------------------------------------------------
+Model: Random Forest
+              precision    recall  f1-score   support
+
+           0       0.81      0.86      0.83        29
+           1       0.87      0.81      0.84        32
+
+    accuracy                           0.84        61
+   macro avg       0.84      0.84      0.84        61
+weighted avg       0.84      0.84      0.84        61
+AUC Score: 0.9283
+--------------------------------------------------
+Model: SVM
+              precision    recall  f1-score   support
+
+           0       0.83      0.83      0.83        29
+           1       0.84      0.84      0.84        32
+
+    accuracy                           0.84        61
+   macro avg       0.84      0.84      0.84        61
+weighted avg       0.84      0.84      0.84        61
+AUC Score: 0.9095
+--------------------------------------------------
